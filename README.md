@@ -74,6 +74,6 @@ message and media storage, chat exports and service operation.
 Have an idea or want to work together?<br>
 **[Message me on Telegram](https://t.me/syatov)** or write to **[amir@syatov.xyz](mailto:amir@syatov.xyz)**.
 
-<sub>DEV BY SYATOV · ALMATY, KAZAKHSTAN</sub>
+<sub>DEV BY SYATOV · ALMATY, KAZAKHSTAN | 2000th contribution lol(2026)</sub>
 
 </div>
